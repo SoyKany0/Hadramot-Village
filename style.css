@@ -1,0 +1,517 @@
+body {
+    margin: 0;
+    font-family: "Roboto", Arial, sans-serif;
+    padding-top: 40px;
+
+    background-color: #2C2C2C;
+    color: #F5EDE4;
+
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 120px;
+}
+
+
+
+
+
+/* navbar*/
+.navbar {
+    background-color: #D6AF8A;
+    padding: 15px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    z-index: 1000;
+
+}
+
+.left-section {
+    display: flex;
+    align-items: center;
+
+}
+
+.logo {
+    height: 74px;
+    border-radius: 35px;
+    transition: transform 0.4s ease;
+}
+
+.logo:hover {
+    cursor: pointer;
+    transform: scale(1.15);
+}
+
+
+.middle-section {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    gap: 30px;
+    font-size: 20px;
+    font-weight: bold;
+    width: 600px;
+
+    justify-content: center;
+}
+
+
+.home-button,
+.about-button,
+.menu-button,
+.contact-button {
+    color: #2C2C2C;
+    cursor: pointer;
+    transition: color 0.2s;
+    font-size: 26px;
+    text-decoration: none;
+}
+
+.home-button:hover,
+.about-button:hover,
+.menu-button:hover,
+.contact-button:hover {
+    color: #8B1E1E;
+
+}
+
+
+
+/*Resturant image */
+
+
+
+.marosh-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.marosh-image-container {
+    position: relative;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+
+.text-in-image-1 {
+    font-size: 64px;
+    color: #f7ebeb;
+    font-family: "Montserrat";
+    font-weight: 700;
+    line-height: 1.2;
+
+}
+
+.text-in-image-1 span {
+    color: #ebb888;
+}
+
+.text-in-image-2 {
+    margin-top: 18px;
+    font-size: 18px;
+    color: #ddd;
+    font-family: "Comfortaa";
+
+    white-space: nowrap;
+}
+
+
+
+.text-in-image-container {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    animation: fadeUp 1.2s ease;
+}
+
+/* About Section */
+.about-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding-top: 40px;
+}
+
+.about-image-container {
+
+    max-width: 460px;
+}
+
+.about-image-container img {
+
+    width: 100%;
+
+    min-width: 280px;
+    height: auto;
+    border-radius: 30px;
+
+}
+
+.about-text-container {
+
+    max-width: 460px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.about-text-container h1 {
+    font-size: 34px;
+    color: #d39b67;
+    white-space: nowrap;
+
+}
+
+.about-text-container p {
+    font-size: 26px;
+    color: #F5EFE6;
+    text-align: center;
+    font-family: 'Montserrat';
+    font-weight: 500;
+}
+
+/* Menu Section */
+
+.menu {
+    max-width: 800px;
+    margin: 0 auto 80px;
+    padding: 20px;
+    background-color: #1f1f1f;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.menu iframe {
+    width: 100%;
+    height: 800px;
+    border: none;
+    border-radius: 12px;
+}
+
+
+.menu-section h2 {
+    color: #d39b67;
+    font-family: "Montserrat";
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 20px;
+    font-size: 40px;
+}
+
+.lunch-menu-section h2 {
+    color: #d39b67;
+    font-family: "Montserrat";
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 20px;
+    font-size: 40px;
+}
+
+.lunch-menu-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 80px;
+
+}
+
+.lunch-menu-container img {
+    max-width: 600px;
+    width: 400px;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* Reviews Section */
+
+.reviews-section {
+    text-align: center;
+    padding-right: 40px;
+    padding-left: 40px;
+    padding-bottom: 50px;
+
+}
+
+.reviews-section h1 {
+    color: #e0a3a3;
+    font-family: "Montserrat";
+    margin-bottom: 50px;
+    margin-top: 100px;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.review-card {
+
+    padding: 30px;
+    border-radius: 25px;
+    background-color: #4A3F36;
+    color: #F5EFE6;
+}
+
+.stars {
+    color: #E0B973;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.review-text {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.review-name {
+    margin-top: 20px;
+    font-weight: 600;
+    color: #F1D6B8;
+}
+
+
+
+/*contact section */
+
+.contact-section {
+    background-color: #3A2F28;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+
+}
+
+
+
+
+.contact-location {
+    color: #C9A46A;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.2s;
+}
+
+.contact-location:hover {
+    color: rgb(177, 68, 68);
+}
+
+.copyright-notice {
+    background-color: #1E1E1E;
+    color: #DADADA;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+    font-family: 'Roboto', Arial, sans-serif;
+}
+
+.contact-section h2 {
+
+    font-family: "Montserrat";
+    margin-bottom: 40px;
+    font-size: 36px;
+    color: #D6AF8A;
+}
+
+.contact-information p {
+    color: #C9A46A;
+    font-size: 15px;
+}
+
+.contact-information h3 {
+    color: #e28080;
+    font-size: 22px;
+}
+
+/* =========================
+   MOBILE STYLES
+   ========================= */
+@media (max-width: 768px) {
+
+    body {
+        padding-top: 90px;
+    }
+
+    /* NAVBAR */
+    .navbar {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .logo {
+        height: 60px;
+    }
+
+    .middle-section {
+        position: static;
+        transform: none;
+        width: 100%;
+        margin-top: 10px;
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+
+    .home-button,
+    .about-button,
+    .menu-button,
+    .contact-button {
+        font-size: 18px;
+    }
+
+    /* HERO IMAGE – FULL VIEW */
+    .marosh-image-container {
+        height: auto;
+        min-height: 65vh;
+        padding: 30px 0;
+    }
+
+    .marosh-image {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    /* HERO TEXT – SCALE DOWN */
+    .text-in-image-container {
+        padding: 20px;
+    }
+
+    .text-in-image-1 {
+        font-size: 25px;
+        line-height: 1.25;
+        padding: 0 10px;
+    }
+
+    .text-in-image-1 span {
+        font-size: 22px;
+        display: block;
+        margin-top: 6px;
+    }
+
+    .text-in-image-2 {
+        font-size: 12px;
+        margin-top: 12px;
+        white-space: normal;
+        opacity: 0.9;
+    }
+
+
+    /* ABOUT SECTION */
+    .about-section {
+        flex-direction: column;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+
+    .about-image-container {
+        max-width: 350px;
+    }
+
+
+
+    .about-text-container h1 {
+        font-size: 28px;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .about-text-container p {
+        font-size: 18px;
+    }
+
+    /* MENU */
+    .menu {
+        margin: 0 15px 60px;
+        padding: 15px;
+    }
+
+    .menu iframe {
+        height: 600px;
+    }
+
+    .menu-section h2,
+    .lunch-menu-section h2 {
+        font-size: 32px;
+    }
+
+    .lunch-menu-container img {
+        max-width: 90%;
+    }
+
+    /* REVIEWS */
+    .reviews-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .reviews-section h1 {
+        font-size: 32px;
+        margin-top: 80px;
+    }
+
+    .review-text {
+        font-size: 16px;
+    }
+
+    /* CONTACT SECTION */
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .contact-section h2 {
+        font-size: 30px;
+    }
+
+    .contact-information h3 {
+        font-size: 20px;
+    }
+
+    .contact-information p,
+    .contact-location {
+        font-size: 14px;
+    }
+
+    /* COPYRIGHT */
+    .copyright-notice {
+        font-size: 12px;
+        padding: 12px;
+    }
+
+    /* PREVENT SIDE SCROLL */
+    html,
+    body {
+        overflow-x: hidden;
+    }
+}
